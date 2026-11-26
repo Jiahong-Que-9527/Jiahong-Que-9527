@@ -1,96 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <title>Capability coverage matrix: six delivered tracks across the data and AI platform lifecycle</title>
-  <rect x="0" y="0" width="1040" height="640" rx="16" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="32" y="58" font-size="26" font-weight="700" fill="#1f2328">Capability map</text>
-  <text x="32" y="86" font-size="14" fill="#57606a">Six delivered tracks covering the full data &amp; AI platform lifecycle</text>
-
-  <rect x="404" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
-  <text x="472" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Ingest</text>
-  <text x="472" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">collect &amp; validate</text>
-  <rect x="559" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
-  <text x="627" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Model</text>
-  <text x="627" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">warehouse &amp; features</text>
-  <rect x="714" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
-  <text x="782" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Deliver</text>
-  <text x="782" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">cloud &amp; serving</text>
-  <rect x="869" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
-  <text x="937" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Operate</text>
-  <text x="937" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">recover &amp; roll back</text>
-  <text x="550" y="137" font-size="14" font-weight="700" fill="#8c959f" text-anchor="middle">→</text>
-  <text x="705" y="137" font-size="14" font-weight="700" fill="#8c959f" text-anchor="middle">→</text>
-  <text x="860" y="137" font-size="14" font-weight="700" fill="#8c959f" text-anchor="middle">→</text>
-
-  <rect x="32" y="172" width="976" height="58" rx="10" fill="#f6f8fa"/>
-  <circle cx="56" cy="201" r="15" fill="#0969da"/>
-  <text x="56" y="206" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <text x="82" y="207" font-size="16.5" font-weight="700" fill="#1f2328">Aviation &amp; air-cargo data</text>
-  <rect x="404" y="182" width="137" height="38" rx="10" fill="#0969da"/>
-  <polyline points="464,202 469.5,208 481,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="559" y="182" width="137" height="38" rx="10" fill="#0969da"/>
-  <polyline points="619,202 624.5,208 636,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="714" y="182" width="137" height="38" rx="10" fill="#0969da"/>
-  <polyline points="774,202 779.5,208 791,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="869" y="182" width="137" height="38" rx="10" fill="#0969da"/>
-  <polyline points="929,202 934.5,208 946,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="32" y="240" width="976" height="58" rx="10" fill="#f6f8fa"/>
-  <circle cx="56" cy="269" r="15" fill="#1a7f37"/>
-  <text x="56" y="274" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <text x="82" y="275" font-size="16.5" font-weight="700" fill="#1f2328">Data engineering</text>
-  <rect x="404" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
-  <polyline points="464,270 469.5,276 481,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="559" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
-  <polyline points="619,270 624.5,276 636,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="714" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
-  <polyline points="774,270 779.5,276 791,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="869" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
-  <polyline points="929,270 934.5,276 946,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="32" y="308" width="976" height="58" rx="10" fill="#f6f8fa"/>
-  <circle cx="56" cy="337" r="15" fill="#8250df"/>
-  <text x="56" y="342" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <text x="82" y="343" font-size="16.5" font-weight="700" fill="#1f2328">ML / MLOps engineering</text>
-  <rect x="404" y="318" width="137" height="38" rx="10" fill="#eaeef2"/>
-  <rect x="559" y="318" width="137" height="38" rx="10" fill="#8250df"/>
-  <polyline points="619,338 624.5,344 636,330" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="714" y="318" width="137" height="38" rx="10" fill="#8250df"/>
-  <polyline points="774,338 779.5,344 791,330" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="869" y="318" width="137" height="38" rx="10" fill="#8250df"/>
-  <polyline points="929,338 934.5,344 946,330" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="32" y="376" width="976" height="58" rx="10" fill="#f6f8fa"/>
-  <circle cx="56" cy="405" r="15" fill="#bf3989"/>
-  <text x="56" y="410" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <text x="82" y="411" font-size="16.5" font-weight="700" fill="#1f2328">DevOps &amp; delivery</text>
-  <rect x="404" y="386" width="137" height="38" rx="10" fill="#eaeef2"/>
-  <rect x="559" y="386" width="137" height="38" rx="10" fill="#eaeef2"/>
-  <rect x="714" y="386" width="137" height="38" rx="10" fill="#bf3989"/>
-  <polyline points="774,406 779.5,412 791,398" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="869" y="386" width="137" height="38" rx="10" fill="#bf3989"/>
-  <polyline points="929,406 934.5,412 946,398" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="32" y="444" width="976" height="58" rx="10" fill="#f6f8fa"/>
-  <circle cx="56" cy="473" r="15" fill="#9a6700"/>
-  <text x="56" y="478" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
-  <text x="82" y="479" font-size="16.5" font-weight="700" fill="#1f2328">Google Cloud</text>
-  <rect x="404" y="454" width="137" height="38" rx="10" fill="#eaeef2"/>
-  <rect x="559" y="454" width="137" height="38" rx="10" fill="#eaeef2"/>
-  <rect x="714" y="454" width="137" height="38" rx="10" fill="#9a6700"/>
-  <polyline points="774,474 779.5,480 791,466" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="869" y="454" width="137" height="38" rx="10" fill="#9a6700"/>
-  <polyline points="929,474 934.5,480 946,466" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-
-  <rect x="32" y="512" width="976" height="58" rx="10" fill="#f6f8fa"/>
-  <circle cx="56" cy="541" r="15" fill="#cf222e"/>
-  <text x="56" y="546" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
-  <text x="82" y="547" font-size="16.5" font-weight="700" fill="#1f2328">Databricks</text>
-  <rect x="404" y="522" width="137" height="38" rx="10" fill="#cf222e"/>
-  <polyline points="464,542 469.5,548 481,530" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="559" y="522" width="137" height="38" rx="10" fill="#cf222e"/>
-  <polyline points="619,542 624.5,548 636,530" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="714" y="522" width="137" height="38" rx="10" fill="#cf222e"/>
-  <polyline points="774,542 779.5,548 791,530" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="869" y="522" width="137" height="38" rx="10" fill="#eaeef2"/>
-
-  <text x="32" y="608" font-size="12.5" fill="#57606a">Colored cell = delivered with tests and recorded evidence · github.com/Jiahong-Que-9527/SoloLakehouse</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="448" viewBox="0 0 860 448" font-family="Arial, Helvetica, sans-serif">
+  <title>Data and AI platform capabilities by lifecycle stage</title>
+  <desc>Selected SoloLakehouse capabilities across ingestion, modeling, delivery, and operations. Check marks denote work demonstrated with tests.</desc>
+  <rect x="0.5" y="0.5" width="859" height="447" rx="15" fill="#FCFBF8" stroke="#DDDCD6"/>
+  <path d="M24 66H836" stroke="#DDDCD6"/>
+  <text x="399" y="48" text-anchor="middle" font-size="23" font-weight="700" fill="#233653">Ingest</text>
+  <text x="519" y="48" text-anchor="middle" font-size="23" font-weight="700" fill="#233653">Model</text>
+  <text x="639" y="48" text-anchor="middle" font-size="23" font-weight="700" fill="#233653">Deliver</text>
+  <text x="759" y="48" text-anchor="middle" font-size="23" font-weight="700" fill="#233653">Operate</text>
+  <g transform="translate(0 103)">
+    <rect x="24" y="-23" width="812" height="46" rx="8" fill="#EFF3F8"/>
+    <rect x="24" y="-13" width="3" height="26" rx="1.5" fill="#406892"/>
+    <text x="38" y="7" font-size="20" font-weight="700" fill="#233653">Aviation &amp; air-cargo data</text>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#D5E3F3"/>
+    <path d="M391 0l5 5 11-11" fill="none" stroke="#204A78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#D5E3F3"/>
+    <path d="M511 0l5 5 11-11" fill="none" stroke="#204A78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="587" y="-17" width="104" height="34" rx="7" fill="#D5E3F3"/>
+    <path d="M631 0l5 5 11-11" fill="none" stroke="#204A78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#D5E3F3"/>
+    <path d="M751 0l5 5 11-11" fill="none" stroke="#204A78" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0 155)">
+    <path d="M24 26H836" stroke="#EBE9E3"/>
+    <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">Data engineering</text>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M391 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M751 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0 207)">
+    <path d="M24 26H836" stroke="#EBE9E3"/>
+    <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">ML / MLOps engineering</text>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M751 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0 259)">
+    <path d="M24 26H836" stroke="#EBE9E3"/>
+    <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">DevOps &amp; delivery</text>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M751 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0 311)">
+    <path d="M24 26H836" stroke="#EBE9E3"/>
+    <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">Google Cloud</text>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M751 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(0 363)">
+    <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">Databricks</text>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M391 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+  </g>
+  <path d="M24 397H836" stroke="#DDDCD6"/>
+  <rect x="38" y="409" width="25" height="23" rx="5" fill="#E5ECF5"/>
+  <path d="M44 420l4 4 8-8" fill="none" stroke="#3D5D80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="74" y="426" font-size="18" fill="#4B5C70">Demonstrated with tests</text>
 </svg>
