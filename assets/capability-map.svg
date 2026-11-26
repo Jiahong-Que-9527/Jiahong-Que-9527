@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="448" viewBox="0 0 860 448" font-family="Arial, Helvetica, sans-serif">
   <title>Data and AI platform capabilities by lifecycle stage</title>
-  <desc>Selected SoloLakehouse capabilities across ingestion, modeling, delivery, and operations. Check marks denote work demonstrated with tests.</desc>
+  <desc>SoloLakehouse capability areas across ingestion, modeling, delivery, and operations.</desc>
   <rect x="0.5" y="0.5" width="859" height="447" rx="15" fill="#FCFBF8" stroke="#DDDCD6"/>
   <path d="M24 66H836" stroke="#DDDCD6"/>
   <text x="399" y="48" text-anchor="middle" font-size="23" font-weight="700" fill="#233653">Ingest</text>
@@ -35,7 +35,8 @@
   <g transform="translate(0 207)">
     <path d="M24 26H836" stroke="#EBE9E3"/>
     <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">ML / MLOps engineering</text>
-    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M391 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="467" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
     <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
@@ -46,8 +47,10 @@
   <g transform="translate(0 259)">
     <path d="M24 26H836" stroke="#EBE9E3"/>
     <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">DevOps &amp; delivery</text>
-    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
-    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M391 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
     <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
@@ -56,8 +59,10 @@
   <g transform="translate(0 311)">
     <path d="M24 26H836" stroke="#EBE9E3"/>
     <text x="38" y="7" font-size="20" font-weight="600" fill="#233653">Google Cloud</text>
-    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
-    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="347" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M391 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="467" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
     <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
@@ -71,10 +76,11 @@
     <path d="M511 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <rect x="587" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
     <path d="M631 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#F4F2EE"/>
+    <rect x="707" y="-17" width="104" height="34" rx="7" fill="#E5ECF5"/>
+    <path d="M751 0l5 5 11-11" fill="none" stroke="#3D5D80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <path d="M24 397H836" stroke="#DDDCD6"/>
   <rect x="38" y="409" width="25" height="23" rx="5" fill="#E5ECF5"/>
   <path d="M44 420l4 4 8-8" fill="none" stroke="#3D5D80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="74" y="426" font-size="18" fill="#4B5C70">Demonstrated with tests</text>
+  <text x="74" y="426" font-size="18" fill="#4B5C70">Capability area</text>
 </svg>
