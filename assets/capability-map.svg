@@ -1,66 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title>Capability map: six delivered tracks of the SoloLakehouse portfolio</title>
-  <rect x="0" y="0" width="1040" height="640" rx="16" fill="#0d1117"/>
-  <text x="32" y="52" font-size="24" font-weight="700" fill="#e6edf3">Capability map</text>
-  <text x="32" y="78" font-size="13.5" fill="#8b949e">Six delivered tracks across the data &amp; AI platform lifecycle — code, tests and recorded evidence in the SoloLakehouse portfolio</text>
+  <rect x="0" y="0" width="1040" height="720" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="32" y="58" font-size="26" font-weight="700" fill="#1f2328">Capability map</text>
+  <text x="32" y="86" font-size="14" fill="#57606a">Six delivered tracks across the data &amp; AI platform lifecycle</text>
 
-  <rect x="28" y="104" width="312" height="244" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="48" y="138" font-size="17" font-weight="700" fill="#e6edf3">Aviation &amp; air-cargo data</text>
-  <rect x="48" y="150" width="36" height="3" rx="1.5" fill="#58a6ff"/>
-  <rect x="48" y="162" width="150" height="22" rx="11" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff" stroke-opacity="0.35"/>
-  <text x="123" y="177" font-size="11" fill="#58a6ff" text-anchor="middle">Flagship · delivered</text>
-  <text x="48" y="210" font-size="12.5" fill="#9aa7b3">OpenSky ADS-B ingestion</text>
-  <text x="48" y="235" font-size="12.5" fill="#9aa7b3">Data quality &amp; release gates</text>
-  <text x="48" y="260" font-size="12.5" fill="#9aa7b3">DuckDB → BigQuery reconciliation</text>
-  <text x="48" y="285" font-size="12.5" fill="#9aa7b3">Domain AI for airport ops</text>
+  <rect x="32" y="112" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+  <circle cx="64" cy="153" r="17" fill="#0969da"/>
+  <text x="64" y="159" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="94" y="148" font-size="19" font-weight="700" fill="#1f2328">Aviation &amp; air-cargo data</text>
+  <rect x="94" y="158" width="136" height="20" rx="10" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.45"/>
+  <text x="162" y="172" font-size="11.5" font-weight="700" fill="#0969da" text-anchor="middle">Flagship · delivered</text>
+  <rect x="346" y="137" width="158" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
+  <text x="425" y="158" font-size="15" fill="#24292f" text-anchor="middle">OpenSky ingestion</text>
+  <rect x="516" y="137" width="133" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
+  <text x="583" y="158" font-size="15" fill="#24292f" text-anchor="middle">Quality gates</text>
+  <rect x="661" y="137" width="167" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
+  <text x="745" y="158" font-size="15" fill="#24292f" text-anchor="middle">DuckDB · BigQuery</text>
+  <rect x="840" y="137" width="100" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
+  <text x="890" y="158" font-size="15" fill="#24292f" text-anchor="middle">Domain AI</text>
 
-  <rect x="364" y="104" width="312" height="244" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="384" y="138" font-size="17" font-weight="700" fill="#e6edf3">Data engineering</text>
-  <rect x="384" y="150" width="36" height="3" rx="1.5" fill="#3fb950"/>
-  <rect x="384" y="162" width="150" height="22" rx="11" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950" stroke-opacity="0.35"/>
-  <text x="459" y="177" font-size="11" fill="#3fb950" text-anchor="middle">Delivered &amp; verified</text>
-  <text x="384" y="210" font-size="12.5" fill="#9aa7b3">dbt · SQL · Python</text>
-  <text x="384" y="235" font-size="12.5" fill="#9aa7b3">Kimball marts, incremental SCD</text>
-  <text x="384" y="260" font-size="12.5" fill="#9aa7b3">Data contracts &amp; dbt tests</text>
-  <text x="384" y="285" font-size="12.5" fill="#9aa7b3">Airflow orchestration</text>
+  <rect x="32" y="206" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+  <circle cx="64" cy="247" r="17" fill="#1a7f37"/>
+  <text x="64" y="253" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="94" y="242" font-size="19" font-weight="700" fill="#1f2328">Data engineering</text>
+  <rect x="94" y="252" width="136" height="20" rx="10" fill="#1a7f37" fill-opacity="0.12" stroke="#1a7f37" stroke-opacity="0.45"/>
+  <text x="162" y="266" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="middle">Delivered &amp; verified</text>
+  <rect x="346" y="231" width="175" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
+  <text x="434" y="252" font-size="15" fill="#24292f" text-anchor="middle">dbt · SQL · Python</text>
+  <rect x="533" y="231" width="142" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
+  <text x="604" y="252" font-size="15" fill="#24292f" text-anchor="middle">Data contracts</text>
+  <rect x="687" y="231" width="150" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
+  <text x="762" y="252" font-size="15" fill="#24292f" text-anchor="middle">Incremental SCD</text>
+  <rect x="849" y="231" width="83" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
+  <text x="891" y="252" font-size="15" fill="#24292f" text-anchor="middle">Airflow</text>
 
-  <rect x="700" y="104" width="312" height="244" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="720" y="138" font-size="17" font-weight="700" fill="#e6edf3">ML / MLOps engineering</text>
-  <rect x="720" y="150" width="36" height="3" rx="1.5" fill="#bc8cff"/>
-  <rect x="720" y="162" width="150" height="22" rx="11" fill="#bc8cff" fill-opacity="0.12" stroke="#bc8cff" stroke-opacity="0.35"/>
-  <text x="795" y="177" font-size="11" fill="#bc8cff" text-anchor="middle">Delivered &amp; verified</text>
-  <text x="720" y="210" font-size="12.5" fill="#9aa7b3">Point-in-time features</text>
-  <text x="720" y="235" font-size="12.5" fill="#9aa7b3">MLflow lineage &amp; registry</text>
-  <text x="720" y="260" font-size="12.5" fill="#9aa7b3">Drift-triggered retraining</text>
-  <text x="720" y="285" font-size="12.5" fill="#9aa7b3">Batch &amp; online serving</text>
+  <rect x="32" y="300" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+  <circle cx="64" cy="341" r="17" fill="#8250df"/>
+  <text x="64" y="347" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="94" y="336" font-size="19" font-weight="700" fill="#1f2328">ML / MLOps engineering</text>
+  <rect x="94" y="346" width="136" height="20" rx="10" fill="#8250df" fill-opacity="0.12" stroke="#8250df" stroke-opacity="0.45"/>
+  <text x="162" y="360" font-size="11.5" font-weight="700" fill="#8250df" text-anchor="middle">Delivered &amp; verified</text>
+  <rect x="346" y="325" width="133" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+  <text x="413" y="346" font-size="15" fill="#24292f" text-anchor="middle">Feature store</text>
+  <rect x="491" y="325" width="142" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+  <text x="562" y="346" font-size="15" fill="#24292f" text-anchor="middle">MLflow lineage</text>
+  <rect x="645" y="325" width="158" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+  <text x="724" y="346" font-size="15" fill="#24292f" text-anchor="middle">Drift monitoring</text>
+  <rect x="815" y="325" width="142" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
+  <text x="886" y="346" font-size="15" fill="#24292f" text-anchor="middle">Model rollback</text>
 
-  <rect x="28" y="372" width="312" height="244" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="48" y="406" font-size="17" font-weight="700" fill="#e6edf3">DevOps &amp; delivery</text>
-  <rect x="48" y="418" width="36" height="3" rx="1.5" fill="#f778ba"/>
-  <rect x="48" y="430" width="150" height="22" rx="11" fill="#f778ba" fill-opacity="0.12" stroke="#f778ba" stroke-opacity="0.35"/>
-  <text x="123" y="445" font-size="11" fill="#f778ba" text-anchor="middle">Delivered &amp; verified</text>
-  <text x="48" y="478" font-size="12.5" fill="#9aa7b3">Docker · GitHub Actions</text>
-  <text x="48" y="503" font-size="12.5" fill="#9aa7b3">Supply-chain checks</text>
-  <text x="48" y="528" font-size="12.5" fill="#9aa7b3">GitOps on k3d + Helm</text>
-  <text x="48" y="553" font-size="12.5" fill="#9aa7b3">Rollback &amp; incident drills</text>
+  <rect x="32" y="394" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+  <circle cx="64" cy="435" r="17" fill="#bf3989"/>
+  <text x="64" y="441" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="94" y="430" font-size="19" font-weight="700" fill="#1f2328">DevOps &amp; delivery</text>
+  <rect x="94" y="440" width="136" height="20" rx="10" fill="#bf3989" fill-opacity="0.12" stroke="#bf3989" stroke-opacity="0.45"/>
+  <text x="162" y="454" font-size="11.5" font-weight="700" fill="#bf3989" text-anchor="middle">Delivered &amp; verified</text>
+  <rect x="346" y="419" width="142" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+  <text x="417" y="440" font-size="15" fill="#24292f" text-anchor="middle">Docker · CI/CD</text>
+  <rect x="500" y="419" width="133" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+  <text x="567" y="440" font-size="15" fill="#24292f" text-anchor="middle">GitOps · Helm</text>
+  <rect x="645" y="419" width="150" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+  <text x="720" y="440" font-size="15" fill="#24292f" text-anchor="middle">Rollback drills</text>
+  <rect x="807" y="419" width="133" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
+  <text x="874" y="440" font-size="15" fill="#24292f" text-anchor="middle">Observability</text>
 
-  <rect x="364" y="372" width="312" height="244" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="384" y="406" font-size="17" font-weight="700" fill="#e6edf3">Google Cloud</text>
-  <rect x="384" y="418" width="36" height="3" rx="1.5" fill="#e3b341"/>
-  <rect x="384" y="430" width="150" height="22" rx="11" fill="#e3b341" fill-opacity="0.12" stroke="#e3b341" stroke-opacity="0.35"/>
-  <text x="459" y="445" font-size="11" fill="#e3b341" text-anchor="middle">Delivered &amp; verified</text>
-  <text x="384" y="478" font-size="12.5" fill="#9aa7b3">Cloud Run · BigQuery</text>
-  <text x="384" y="503" font-size="12.5" fill="#9aa7b3">Pub/Sub event processing</text>
-  <text x="384" y="528" font-size="12.5" fill="#9aa7b3">Terraform &amp; Workload Identity</text>
-  <text x="384" y="553" font-size="12.5" fill="#9aa7b3">Governed data products</text>
+  <rect x="32" y="488" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+  <circle cx="64" cy="529" r="17" fill="#9a6700"/>
+  <text x="64" y="535" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="94" y="524" font-size="19" font-weight="700" fill="#1f2328">Google Cloud</text>
+  <rect x="94" y="534" width="136" height="20" rx="10" fill="#9a6700" fill-opacity="0.12" stroke="#9a6700" stroke-opacity="0.45"/>
+  <text x="162" y="548" font-size="11.5" font-weight="700" fill="#9a6700" text-anchor="middle">Delivered &amp; verified</text>
+  <rect x="346" y="513" width="100" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
+  <text x="396" y="534" font-size="15" fill="#24292f" text-anchor="middle">Cloud Run</text>
+  <rect x="458" y="513" width="175" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
+  <text x="546" y="534" font-size="15" fill="#24292f" text-anchor="middle">BigQuery · Iceberg</text>
+  <rect x="645" y="513" width="83" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
+  <text x="687" y="534" font-size="15" fill="#24292f" text-anchor="middle">Pub/Sub</text>
+  <rect x="740" y="513" width="100" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
+  <text x="790" y="534" font-size="15" fill="#24292f" text-anchor="middle">Terraform</text>
 
-  <rect x="700" y="372" width="312" height="244" rx="14" fill="#161b22" stroke="#30363d"/>
-  <text x="720" y="406" font-size="17" font-weight="700" fill="#e6edf3">Databricks</text>
-  <rect x="720" y="418" width="36" height="3" rx="1.5" fill="#ff7b72"/>
-  <rect x="720" y="430" width="176" height="22" rx="11" fill="#ff7b72" fill-opacity="0.12" stroke="#ff7b72" stroke-opacity="0.35"/>
-  <text x="808" y="445" font-size="11" fill="#ff7b72" text-anchor="middle">Delivered · Free Edition</text>
-  <text x="720" y="478" font-size="12.5" fill="#9aa7b3">Delta Lake &amp; CDC</text>
-  <text x="720" y="503" font-size="12.5" fill="#9aa7b3">Unity Catalog governance</text>
-  <text x="720" y="528" font-size="12.5" fill="#9aa7b3">MLflow forecasting</text>
-  <text x="720" y="553" font-size="12.5" fill="#9aa7b3">Workspace provisioning</text>
+  <rect x="32" y="582" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
+  <circle cx="64" cy="623" r="17" fill="#cf222e"/>
+  <text x="64" y="629" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="94" y="618" font-size="19" font-weight="700" fill="#1f2328">Databricks</text>
+  <rect x="94" y="628" width="160" height="20" rx="10" fill="#cf222e" fill-opacity="0.12" stroke="#cf222e" stroke-opacity="0.45"/>
+  <text x="174" y="642" font-size="11.5" font-weight="700" fill="#cf222e" text-anchor="middle">Delivered · Free Edition</text>
+  <rect x="346" y="607" width="108" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+  <text x="400" y="628" font-size="15" fill="#24292f" text-anchor="middle">Delta Lake</text>
+  <rect x="466" y="607" width="133" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+  <text x="533" y="628" font-size="15" fill="#24292f" text-anchor="middle">Unity Catalog</text>
+  <rect x="611" y="607" width="133" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+  <text x="678" y="628" font-size="15" fill="#24292f" text-anchor="middle">CDC pipelines</text>
+  <rect x="756" y="607" width="175" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
+  <text x="844" y="628" font-size="15" fill="#24292f" text-anchor="middle">MLflow forecasting</text>
+
+  <text x="32" y="700" font-size="12.5" fill="#57606a">Every track is versioned, tested and backed by recorded evidence · github.com/Jiahong-Que-9527/SoloLakehouse</text>
 </svg>
