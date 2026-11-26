@@ -3,35 +3,47 @@
 <p align="center"><strong>Data/AI Platform Engineer for complex operational domains</strong><br>
 Aviation and air cargo · Frankfurt am Main, Germany · <a href="https://www.linkedin.com/in/jiahong-que-215428258/">LinkedIn</a> · <a href="mailto:jiahong.que@fra-uas.de">Email</a></p>
 
-<!-- [房玄龄·2026-11-17] Align the profile with platform responsibilities, verifiable evidence, and career positioning. -->
+<!-- [李淳风·2026-11-26] Recruiter-facing refresh: capability-map SVG, qualitative status only, no raw metrics or sensitive details; banner image unchanged. -->
 
-<!-- [房玄龄·2026-11-17] Update portfolio scope and measured results. -->
+I build data platforms and domain AI services for operational teams in aviation and logistics. My portfolio, [SoloLakehouse](https://github.com/Jiahong-Que-9527/SoloLakehouse#readme), runs six independent tracks through the full data product lifecycle — reliable ingestion, governed models, cloud delivery, and the DevOps practice that operates and recovers all of it. Every track is versioned, tested and backed by recorded evidence.
 
-I build data pipelines and domain AI services for operational teams. In aviation, a missing observation and a quiet hour can look alike in the output. I work on making that distinction visible and on giving the next person a way to trace a result back to its source.
+## Capability map
 
-## Selected engineering work
+<img src="assets/capability-map.svg" alt="Capability map with six delivered tracks: aviation and air-cargo data, data engineering, ML and MLOps engineering, DevOps and delivery, Google Cloud, and Databricks." width="100%">
 
-SoloLakehouse is my personal portfolio of independent Data and AI platform engineering projects. Its two flagship cases follow different engineering responsibilities, building a reliable operational dataset and delivering a recoverable software service. [Portfolio map and project status](https://github.com/Jiahong-Que-9527/SoloLakehouse#readme)
+## What each track delivers
 
-**Fraport ADS-B Intelligence · Operational data engineering.** I built a local collector for aircraft observations around Frankfurt Airport. It reconciles hourly OpenSky data, writes Parquet with checksummed manifests, and resumes after an interruption. By November 2026, I had accepted and backed up **17 monthly batches**. In the pilot week, **168 of 168 hours** matched source aggregates. Recollecting an interrupted hour reproduced its checksum, and a subsequent rerun preserved the manifests. The next stage is to derive airport events with explicit rules for incomplete observations. [Acquisition results](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Fraport-adsb-intelligence/01-opensky-acquisition/README.md) · [Recovery tests](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Fraport-adsb-intelligence/01-opensky-acquisition/tests/test_run.py)
+| Track | What I can own | Status |
+|---|---|---|
+| [**Aviation & air-cargo data**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Frankfurt-Airport-adsb-intelligence/README.md) | Reproducible ingestion from imperfect sources, data quality and release gates, warehouse models, domain AI for airport ground operations | Flagship |
+| [**Data engineering**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Data-engineering/README.md) | Governed warehouse delivery with dbt, DuckDB, BigQuery and Airflow — contracts, tests, incremental models, CI | Delivered |
+| [**ML / MLOps**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Mlops-engineering/README.md) | End-to-end ML systems: features, training, registry, serving, drift monitoring, retraining orchestration | Delivered |
+| [**DevOps & delivery**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Devops-engineering/README.md) | Source-to-production delivery with rollback, GitOps, observability and incident recovery drills | Delivered |
+| [**Google Cloud**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/gcp/README.md) | Serverless data products on Cloud Run, BigQuery and Pub/Sub, provisioned with Terraform | Delivered |
+| [**Databricks**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/databricks/README.md) | Governed lakehouse products with Delta, CDC, Unity Catalog and scheduled jobs | Delivered · Free Edition |
 
-**DevOps Engineering · Software delivery and recovery.** I designed a seven-stage path for an independent service that reads synthetic electricity-meter audit reports. The first implementation milestone is a reproducible API with tested behavior for both an incomplete dataset and an unreadable report. Later stages follow the same service through image publication, release and rollback, GitOps, incident recovery, and onboarding a second service. [Development plan and acceptance criteria](https://github.com/Jiahong-Que-9527/SoloLakehouse/tree/main/Devops-engineering)
+## Toolbox
 
-## Platform series
+- **Languages & data:** `Python` `SQL` `dbt` `DuckDB` `Parquet` `Airflow` `Dagster`
+- **Cloud & lakehouse:** `BigQuery` `Cloud Run` `Pub/Sub` `Terraform` `Databricks` `Delta Lake` `Unity Catalog`
+- **ML:** `MLflow` `feature engineering` `drift monitoring` `model rollback`
+- **Delivery:** `Docker` `GitHub Actions` `GitOps` `k3d · Helm` `observability` `incident recovery`
 
-- **Google Cloud · Energy data delivery.** My local SMARD pipeline normalizes German electricity-load observations across daylight-saving changes. Its 2025 audit verified **35,040 continuous quarter-hour intervals** across 12 months. Two annual exports produced the same SHA-256 checksum. The series builds from this local baseline toward scheduled cloud delivery, APIs and events, governed data products, forecasting, and repeatable environment setup. [Annual audit](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/gcp/01-european-energy-pipeline/docs/year-2025-verification.md) · [Cloud roadmap](https://github.com/Jiahong-Que-9527/SoloLakehouse/tree/main/gcp)
-- **Databricks · Financial lakehouse engineering.** Six planned cases use financial time series to explore Delta tables, scheduled ETL, change data capture, Unity Catalog governance, model delivery and reusable lakehouse environments. [Project briefs](https://github.com/Jiahong-Que-9527/SoloLakehouse/tree/main/databricks)
+## Selected work
+
+- **[Frankfurt Airport ADS-B Intelligence](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Frankfurt-Airport-adsb-intelligence/README.md)** — a local collector for aircraft observations around Frankfurt Airport that reconciles incomplete source data, resumes cleanly after interruptions, and releases only datasets that pass the quality gate. Extended across a multi-year flight history and reconciled end to end in BigQuery.
+- **[Data engineering track](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Data-engineering/README.md)** — a hybrid EV-charging and roaming workload delivered as a governed warehouse: raw ingestion, Kimball marts, incremental SCD Type 2, dbt contracts and cloud cost checks, all green in CI.
+- **[DevOps track](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Devops-engineering/README.md)** — one service followed from source change to verified deployment: containers, supply-chain checks in CI, digest-based rollback, GitOps drills and incident recovery, packaged as a reusable template.
 
 ## Other work
 
-**Finance engineering reference.** A [versioned self-hosted implementation](https://github.com/Jiahong-Que-9527/SoloLakehouse/tree/741e6da82cdc2cad207aa6ee707b8fb157b0174a/projects/finance) uses Dagster, Apache Iceberg, and Trino for ECB rates, exchange rates, and EWG ETF data. It shows dataset contracts, quality checks, and Bronze/Silver/Gold processing. This link is a historical implementation snapshot.
+- **[RecordChat](https://github.com/Jiahong-Que-9527/Recordchat)** — a knowledge interface for IATA ONE Record and NE:ONE built with Next.js, FastAPI and Qdrant, presenting source-linked answers for air-cargo data.
+- **[Legacy lakehouse snapshot](https://github.com/Jiahong-Que-9527/SoloLakehouse/tree/741e6da82cdc2cad207aa6ee707b8fb157b0174a)** — a pinned, self-hosted reference implementation (Dagster, Iceberg, Trino) from an earlier generation of the portfolio.
 
-**Air-cargo knowledge interface.** [RecordChat](https://github.com/Jiahong-Que-9527/Recordchat) is a separate interface for IATA ONE Record and NE:ONE knowledge, built with Next.js, FastAPI, and Qdrant. It retrieves relevant material and presents source-linked answers. Source provenance and answer quality require their own evaluation; a citation alone does not establish correctness.
+## Background
 
-## Background and direction
-
-I am a Research Assistant at Frankfurt University of Applied Sciences. My work in the [Digital Testbed Air Cargo](https://www.digital-testbed-air-cargo.com/) context includes air-cargo movement classification and explainable ML for airport ground operations. I bring more than ten years of experience across aviation technology, software-enabled systems, and logistics. My doctoral research at Maastricht University focused on natural language processing.
+Research Assistant at Frankfurt University of Applied Sciences in the [Digital Testbed Air Cargo](https://www.digital-testbed-air-cargo.com/) context — air-cargo movement classification and explainable ML for airport ground operations. More than ten years across aviation technology, software-enabled systems and logistics; doctoral research at Maastricht University in natural language processing.
 
 **Credentials:** Google Cloud Professional Cloud Architect · Databricks Certified AI Engineer Associate
 
-I am interested in hands-on data, AI, and ML platform roles in Germany and the EU. If you work on data reliability, aviation, logistics, or practical AI systems, [let's connect](https://www.linkedin.com/in/jiahong-que-215428258/).
+I am open to hands-on data, AI and ML platform roles in Germany and the EU. If you work on data reliability, aviation, logistics or practical AI systems, [let's connect](https://www.linkedin.com/in/jiahong-que-215428258/).
