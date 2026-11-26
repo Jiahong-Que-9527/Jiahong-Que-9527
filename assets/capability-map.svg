@@ -1,98 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-  <title>Capability map: six delivered tracks of the SoloLakehouse portfolio</title>
-  <rect x="0" y="0" width="1040" height="720" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="640" viewBox="0 0 1040 640" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Capability coverage matrix: six delivered tracks across the data and AI platform lifecycle</title>
+  <rect x="0" y="0" width="1040" height="640" rx="16" fill="#ffffff" stroke="#d0d7de"/>
   <text x="32" y="58" font-size="26" font-weight="700" fill="#1f2328">Capability map</text>
-  <text x="32" y="86" font-size="14" fill="#57606a">Six delivered tracks across the data &amp; AI platform lifecycle</text>
+  <text x="32" y="86" font-size="14" fill="#57606a">Six delivered tracks covering the full data &amp; AI platform lifecycle</text>
 
-  <rect x="32" y="112" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
-  <circle cx="64" cy="153" r="17" fill="#0969da"/>
-  <text x="64" y="159" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
-  <text x="94" y="148" font-size="19" font-weight="700" fill="#1f2328">Aviation &amp; air-cargo data</text>
-  <rect x="94" y="158" width="136" height="20" rx="10" fill="#0969da" fill-opacity="0.12" stroke="#0969da" stroke-opacity="0.45"/>
-  <text x="162" y="172" font-size="11.5" font-weight="700" fill="#0969da" text-anchor="middle">Flagship · delivered</text>
-  <rect x="346" y="137" width="158" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
-  <text x="425" y="158" font-size="15" fill="#24292f" text-anchor="middle">OpenSky ingestion</text>
-  <rect x="516" y="137" width="133" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
-  <text x="583" y="158" font-size="15" fill="#24292f" text-anchor="middle">Quality gates</text>
-  <rect x="661" y="137" width="167" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
-  <text x="745" y="158" font-size="15" fill="#24292f" text-anchor="middle">DuckDB · BigQuery</text>
-  <rect x="840" y="137" width="100" height="32" rx="16" fill="#ffffff" stroke="#0969da" stroke-opacity="0.45"/>
-  <text x="890" y="158" font-size="15" fill="#24292f" text-anchor="middle">Domain AI</text>
+  <rect x="404" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="472" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Ingest</text>
+  <text x="472" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">collect &amp; validate</text>
+  <rect x="559" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="627" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Model</text>
+  <text x="627" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">warehouse &amp; features</text>
+  <rect x="714" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="782" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Deliver</text>
+  <text x="782" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">cloud &amp; serving</text>
+  <rect x="869" y="112" width="137" height="40" rx="10" fill="#f6f8fa" stroke="#d8dee4"/>
+  <text x="937" y="130" font-size="15.5" font-weight="700" fill="#1f2328" text-anchor="middle">Operate</text>
+  <text x="937" y="146" font-size="10.5" fill="#57606a" text-anchor="middle">recover &amp; roll back</text>
+  <text x="550" y="137" font-size="14" font-weight="700" fill="#8c959f" text-anchor="middle">→</text>
+  <text x="705" y="137" font-size="14" font-weight="700" fill="#8c959f" text-anchor="middle">→</text>
+  <text x="860" y="137" font-size="14" font-weight="700" fill="#8c959f" text-anchor="middle">→</text>
 
-  <rect x="32" y="206" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
-  <circle cx="64" cy="247" r="17" fill="#1a7f37"/>
-  <text x="64" y="253" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
-  <text x="94" y="242" font-size="19" font-weight="700" fill="#1f2328">Data engineering</text>
-  <rect x="94" y="252" width="136" height="20" rx="10" fill="#1a7f37" fill-opacity="0.12" stroke="#1a7f37" stroke-opacity="0.45"/>
-  <text x="162" y="266" font-size="11.5" font-weight="700" fill="#1a7f37" text-anchor="middle">Delivered &amp; verified</text>
-  <rect x="346" y="231" width="175" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
-  <text x="434" y="252" font-size="15" fill="#24292f" text-anchor="middle">dbt · SQL · Python</text>
-  <rect x="533" y="231" width="142" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
-  <text x="604" y="252" font-size="15" fill="#24292f" text-anchor="middle">Data contracts</text>
-  <rect x="687" y="231" width="150" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
-  <text x="762" y="252" font-size="15" fill="#24292f" text-anchor="middle">Incremental SCD</text>
-  <rect x="849" y="231" width="83" height="32" rx="16" fill="#ffffff" stroke="#1a7f37" stroke-opacity="0.45"/>
-  <text x="891" y="252" font-size="15" fill="#24292f" text-anchor="middle">Airflow</text>
+  <rect x="32" y="172" width="976" height="58" rx="10" fill="#f6f8fa"/>
+  <circle cx="56" cy="201" r="15" fill="#0969da"/>
+  <text x="56" y="206" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="82" y="207" font-size="16.5" font-weight="700" fill="#1f2328">Aviation &amp; air-cargo data</text>
+  <rect x="404" y="182" width="137" height="38" rx="10" fill="#0969da"/>
+  <polyline points="464,202 469.5,208 481,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="559" y="182" width="137" height="38" rx="10" fill="#0969da"/>
+  <polyline points="619,202 624.5,208 636,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="714" y="182" width="137" height="38" rx="10" fill="#0969da"/>
+  <polyline points="774,202 779.5,208 791,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="869" y="182" width="137" height="38" rx="10" fill="#0969da"/>
+  <polyline points="929,202 934.5,208 946,194" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="32" y="300" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
-  <circle cx="64" cy="341" r="17" fill="#8250df"/>
-  <text x="64" y="347" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
-  <text x="94" y="336" font-size="19" font-weight="700" fill="#1f2328">ML / MLOps engineering</text>
-  <rect x="94" y="346" width="136" height="20" rx="10" fill="#8250df" fill-opacity="0.12" stroke="#8250df" stroke-opacity="0.45"/>
-  <text x="162" y="360" font-size="11.5" font-weight="700" fill="#8250df" text-anchor="middle">Delivered &amp; verified</text>
-  <rect x="346" y="325" width="133" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-  <text x="413" y="346" font-size="15" fill="#24292f" text-anchor="middle">Feature store</text>
-  <rect x="491" y="325" width="142" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-  <text x="562" y="346" font-size="15" fill="#24292f" text-anchor="middle">MLflow lineage</text>
-  <rect x="645" y="325" width="158" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-  <text x="724" y="346" font-size="15" fill="#24292f" text-anchor="middle">Drift monitoring</text>
-  <rect x="815" y="325" width="142" height="32" rx="16" fill="#ffffff" stroke="#8250df" stroke-opacity="0.45"/>
-  <text x="886" y="346" font-size="15" fill="#24292f" text-anchor="middle">Model rollback</text>
+  <rect x="32" y="240" width="976" height="58" rx="10" fill="#f6f8fa"/>
+  <circle cx="56" cy="269" r="15" fill="#1a7f37"/>
+  <text x="56" y="274" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="82" y="275" font-size="16.5" font-weight="700" fill="#1f2328">Data engineering</text>
+  <rect x="404" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
+  <polyline points="464,270 469.5,276 481,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="559" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
+  <polyline points="619,270 624.5,276 636,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="714" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
+  <polyline points="774,270 779.5,276 791,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="869" y="250" width="137" height="38" rx="10" fill="#1a7f37"/>
+  <polyline points="929,270 934.5,276 946,262" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="32" y="394" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
-  <circle cx="64" cy="435" r="17" fill="#bf3989"/>
-  <text x="64" y="441" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
-  <text x="94" y="430" font-size="19" font-weight="700" fill="#1f2328">DevOps &amp; delivery</text>
-  <rect x="94" y="440" width="136" height="20" rx="10" fill="#bf3989" fill-opacity="0.12" stroke="#bf3989" stroke-opacity="0.45"/>
-  <text x="162" y="454" font-size="11.5" font-weight="700" fill="#bf3989" text-anchor="middle">Delivered &amp; verified</text>
-  <rect x="346" y="419" width="142" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
-  <text x="417" y="440" font-size="15" fill="#24292f" text-anchor="middle">Docker · CI/CD</text>
-  <rect x="500" y="419" width="133" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
-  <text x="567" y="440" font-size="15" fill="#24292f" text-anchor="middle">GitOps · Helm</text>
-  <rect x="645" y="419" width="150" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
-  <text x="720" y="440" font-size="15" fill="#24292f" text-anchor="middle">Rollback drills</text>
-  <rect x="807" y="419" width="133" height="32" rx="16" fill="#ffffff" stroke="#bf3989" stroke-opacity="0.45"/>
-  <text x="874" y="440" font-size="15" fill="#24292f" text-anchor="middle">Observability</text>
+  <rect x="32" y="308" width="976" height="58" rx="10" fill="#f6f8fa"/>
+  <circle cx="56" cy="337" r="15" fill="#8250df"/>
+  <text x="56" y="342" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="82" y="343" font-size="16.5" font-weight="700" fill="#1f2328">ML / MLOps engineering</text>
+  <rect x="404" y="318" width="137" height="38" rx="10" fill="#eaeef2"/>
+  <rect x="559" y="318" width="137" height="38" rx="10" fill="#8250df"/>
+  <polyline points="619,338 624.5,344 636,330" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="714" y="318" width="137" height="38" rx="10" fill="#8250df"/>
+  <polyline points="774,338 779.5,344 791,330" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="869" y="318" width="137" height="38" rx="10" fill="#8250df"/>
+  <polyline points="929,338 934.5,344 946,330" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="32" y="488" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
-  <circle cx="64" cy="529" r="17" fill="#9a6700"/>
-  <text x="64" y="535" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
-  <text x="94" y="524" font-size="19" font-weight="700" fill="#1f2328">Google Cloud</text>
-  <rect x="94" y="534" width="136" height="20" rx="10" fill="#9a6700" fill-opacity="0.12" stroke="#9a6700" stroke-opacity="0.45"/>
-  <text x="162" y="548" font-size="11.5" font-weight="700" fill="#9a6700" text-anchor="middle">Delivered &amp; verified</text>
-  <rect x="346" y="513" width="100" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
-  <text x="396" y="534" font-size="15" fill="#24292f" text-anchor="middle">Cloud Run</text>
-  <rect x="458" y="513" width="175" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
-  <text x="546" y="534" font-size="15" fill="#24292f" text-anchor="middle">BigQuery · Iceberg</text>
-  <rect x="645" y="513" width="83" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
-  <text x="687" y="534" font-size="15" fill="#24292f" text-anchor="middle">Pub/Sub</text>
-  <rect x="740" y="513" width="100" height="32" rx="16" fill="#ffffff" stroke="#9a6700" stroke-opacity="0.45"/>
-  <text x="790" y="534" font-size="15" fill="#24292f" text-anchor="middle">Terraform</text>
+  <rect x="32" y="376" width="976" height="58" rx="10" fill="#f6f8fa"/>
+  <circle cx="56" cy="405" r="15" fill="#bf3989"/>
+  <text x="56" y="410" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="82" y="411" font-size="16.5" font-weight="700" fill="#1f2328">DevOps &amp; delivery</text>
+  <rect x="404" y="386" width="137" height="38" rx="10" fill="#eaeef2"/>
+  <rect x="559" y="386" width="137" height="38" rx="10" fill="#eaeef2"/>
+  <rect x="714" y="386" width="137" height="38" rx="10" fill="#bf3989"/>
+  <polyline points="774,406 779.5,412 791,398" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="869" y="386" width="137" height="38" rx="10" fill="#bf3989"/>
+  <polyline points="929,406 934.5,412 946,398" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <rect x="32" y="582" width="976" height="82" rx="12" fill="#f6f8fa" stroke="#d8dee4"/>
-  <circle cx="64" cy="623" r="17" fill="#cf222e"/>
-  <text x="64" y="629" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
-  <text x="94" y="618" font-size="19" font-weight="700" fill="#1f2328">Databricks</text>
-  <rect x="94" y="628" width="160" height="20" rx="10" fill="#cf222e" fill-opacity="0.12" stroke="#cf222e" stroke-opacity="0.45"/>
-  <text x="174" y="642" font-size="11.5" font-weight="700" fill="#cf222e" text-anchor="middle">Delivered · Free Edition</text>
-  <rect x="346" y="607" width="108" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-  <text x="400" y="628" font-size="15" fill="#24292f" text-anchor="middle">Delta Lake</text>
-  <rect x="466" y="607" width="133" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-  <text x="533" y="628" font-size="15" fill="#24292f" text-anchor="middle">Unity Catalog</text>
-  <rect x="611" y="607" width="133" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-  <text x="678" y="628" font-size="15" fill="#24292f" text-anchor="middle">CDC pipelines</text>
-  <rect x="756" y="607" width="175" height="32" rx="16" fill="#ffffff" stroke="#cf222e" stroke-opacity="0.45"/>
-  <text x="844" y="628" font-size="15" fill="#24292f" text-anchor="middle">MLflow forecasting</text>
+  <rect x="32" y="444" width="976" height="58" rx="10" fill="#f6f8fa"/>
+  <circle cx="56" cy="473" r="15" fill="#9a6700"/>
+  <text x="56" y="478" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="82" y="479" font-size="16.5" font-weight="700" fill="#1f2328">Google Cloud</text>
+  <rect x="404" y="454" width="137" height="38" rx="10" fill="#eaeef2"/>
+  <rect x="559" y="454" width="137" height="38" rx="10" fill="#eaeef2"/>
+  <rect x="714" y="454" width="137" height="38" rx="10" fill="#9a6700"/>
+  <polyline points="774,474 779.5,480 791,466" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="869" y="454" width="137" height="38" rx="10" fill="#9a6700"/>
+  <polyline points="929,474 934.5,480 946,466" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <text x="32" y="700" font-size="12.5" fill="#57606a">Every track is versioned, tested and backed by recorded evidence · github.com/Jiahong-Que-9527/SoloLakehouse</text>
+  <rect x="32" y="512" width="976" height="58" rx="10" fill="#f6f8fa"/>
+  <circle cx="56" cy="541" r="15" fill="#cf222e"/>
+  <text x="56" y="546" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="82" y="547" font-size="16.5" font-weight="700" fill="#1f2328">Databricks</text>
+  <rect x="404" y="522" width="137" height="38" rx="10" fill="#cf222e"/>
+  <polyline points="464,542 469.5,548 481,530" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="559" y="522" width="137" height="38" rx="10" fill="#cf222e"/>
+  <polyline points="619,542 624.5,548 636,530" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="714" y="522" width="137" height="38" rx="10" fill="#cf222e"/>
+  <polyline points="774,542 779.5,548 791,530" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="869" y="522" width="137" height="38" rx="10" fill="#eaeef2"/>
+
+  <text x="32" y="608" font-size="12.5" fill="#57606a">Colored cell = delivered with tests and recorded evidence · github.com/Jiahong-Que-9527/SoloLakehouse</text>
 </svg>

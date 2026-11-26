@@ -9,7 +9,7 @@ I build data platforms and domain AI services for operational teams in aviation 
 
 ## Capability map
 
-<img src="assets/capability-map.svg" alt="Capability map with six delivered tracks: aviation and air-cargo data, data engineering, ML and MLOps engineering, DevOps and delivery, Google Cloud, and Databricks." width="100%">
+<img src="assets/capability-map.svg" alt="Capability coverage matrix: six delivered tracks — aviation and air-cargo data, data engineering, ML and MLOps, DevOps and delivery, Google Cloud, and Databricks — across four lifecycle stages: ingest, model, deliver and operate." width="100%">
 
 ## What each track delivers
 
