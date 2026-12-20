@@ -1,7 +1,7 @@
 # ![Jiahong Que - Aviation, logistics and Data & AI Platform Engineering](assets/jiahong-que-aviation-data-ai.png)
 
 <p align="center"><strong>Data/AI Platform Engineer for complex operational domains</strong><br>
-Aviation and air cargo · Frankfurt am Main, Germany · <a href="https://www.linkedin.com/in/jiahong-que-215428258/">LinkedIn</a> · <a href="mailto:jiahong.que@fra-uas.de">Email</a></p>
+Aviation and air cargo · Frankfurt am Main, Germany · <a href="https://www.linkedin.com/in/jiahong-que-215428258/">LinkedIn</a> · <a href="mailto:jiahong.que@airque.org">Email</a></p>
 
 <!-- [李淳风·2026-11-26] Recruiter-facing refresh: capability-map SVG, qualitative status only, no raw metrics or sensitive details; banner image unchanged. -->
 
