@@ -1,26 +1,26 @@
-<svg viewBox="0 0 920 128" width="920" height="128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="End-to-end data and AI platform lifecycle">
-  <rect width="920" height="128" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
-  <rect x="18" y="20" width="198" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="18" y="20" width="5" height="88" rx="3" fill="#0284c7"/>
-  <text x="34" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" fill="#0284c7">01 INGEST</text>
-  <text x="34" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Real-world feeds</text>
-  <text x="34" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#64748b">adsb.lol · APIs · Pub/Sub</text>
-  <text x="229" y="69" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16" fill="#0284c7">→</text>
-  <rect x="242" y="20" width="198" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="242" y="20" width="5" height="88" rx="3" fill="#0284c7"/>
-  <text x="258" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" fill="#0284c7">02 VALIDATE &amp; MODEL</text>
-  <text x="258" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Governed lakehouse</text>
-  <text x="258" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#64748b">dbt · DuckDB · Dagster · OMD</text>
-  <text x="453" y="69" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16" fill="#0284c7">→</text>
-  <rect x="466" y="20" width="198" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="466" y="20" width="5" height="88" rx="3" fill="#0ea5e9"/>
-  <text x="482" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" fill="#0284c7">03 SERVE &amp; AI</text>
-  <text x="482" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Analytics &amp; ML</text>
-  <text x="482" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#64748b">BigQuery · Databricks · RAG</text>
-  <text x="677" y="69" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16" fill="#0284c7">→</text>
-  <rect x="690" y="20" width="212" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="690" y="20" width="5" height="88" rx="3" fill="#38bdf8"/>
-  <text x="706" y="42" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10.5" font-weight="700" fill="#0284c7">04 OPERATE</text>
-  <text x="706" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Reliable delivery</text>
-  <text x="706" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11.5" fill="#64748b">Terraform · GitOps · CI/CD</text>
+<svg viewBox="0 0 920 152" width="920" height="152" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Platform lifecycle: ingest, validate and model, serve, operate">
+<rect x="0.5" y="0.5" width="919" height="151" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="16" y="16" width="210" height="120" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="32" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0369a1" text-anchor="start" >1  Ingest</text>
+<text x="32" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="start" >Real-world feeds</text>
+<text x="32" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >adsb.lol · APIs</text>
+<text x="32" y="115" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >Pub/Sub</text>
+<path d="M231 70 l6 6 l-6 6" fill="none" stroke="#0284c7" stroke-width="2"/>
+<rect x="242" y="16" width="210" height="120" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="258" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0369a1" text-anchor="start" >2  Validate &amp; model</text>
+<text x="258" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="start" >Governed lakehouse</text>
+<text x="258" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >dbt · DuckDB · Dagster</text>
+<text x="258" y="115" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >OpenMetadata</text>
+<path d="M457 70 l6 6 l-6 6" fill="none" stroke="#0284c7" stroke-width="2"/>
+<rect x="468" y="16" width="210" height="120" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="484" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0369a1" text-anchor="start" >3  Serve</text>
+<text x="484" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="start" >Analytics &amp; ML</text>
+<text x="484" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >BigQuery · Databricks</text>
+<text x="484" y="115" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >RAG</text>
+<path d="M683 70 l6 6 l-6 6" fill="none" stroke="#0284c7" stroke-width="2"/>
+<rect x="694" y="16" width="210" height="120" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="710" y="42" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0369a1" text-anchor="start" >4  Operate</text>
+<text x="710" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="start" >Reliable delivery</text>
+<text x="710" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >Terraform · GitOps</text>
+<text x="710" y="115" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start" >CI/CD</text>
 </svg>
