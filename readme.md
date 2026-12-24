@@ -21,7 +21,7 @@ I build data platforms, data-quality benchmarks and applied ML systems for aviat
 
 ### [AirQue: open aviation data quality benchmark](https://github.com/airque-org/airque-benchmark)
 
-How far can open ADS-B data be relied on? AirQue grades `adsb.lol` data for **20 European airports over 30 days** and three analytical uses. The release includes CSV and Parquet files, SHA-256 checksums, Python and DuckDB quickstarts, and stated limits.
+How far can open ADS-B data be relied on? I created and maintain AirQue, which grades `adsb.lol` data for **20 European airports over 30 days** and three analytical uses. The release includes CSV and Parquet files, SHA-256 checksums, Python and DuckDB quickstarts, and stated limits.
 
 <p align="center">
   <a href="https://airque.org">
