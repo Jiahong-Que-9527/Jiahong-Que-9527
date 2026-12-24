@@ -1,49 +1,64 @@
-# ![Jiahong Que - Aviation, logistics and Data & AI Platform Engineering](assets/jiahong-que-aviation-data-ai.png)
+<p align="center">
+  <img src="assets/profile-hero.svg" alt="Jiahong Que — Data & AI Platform Engineer" width="100%">
+</p>
 
-<p align="center"><strong>Data/AI Platform Engineer for complex operational domains</strong><br>
-Aviation and air cargo · Frankfurt am Main, Germany · <a href="https://www.linkedin.com/in/jiahong-que-215428258/">LinkedIn</a> · <a href="mailto:jiahong.que@airque.org">Email</a></p>
+<p align="center">
+  <strong>Data &amp; AI Platform Engineer for Operational Domains</strong><br>
+  Aviation &amp; Logistics · Frankfurt am Main, Germany ·
+  <a href="https://airque.org">airque.org</a> ·
+  <a href="https://www.linkedin.com/in/jiahong-que-215428258/">LinkedIn</a> ·
+  <a href="mailto:jiahong.que@airque.org">Email</a> ·
+  <a href="https://github.com/airque-org">@airque-org</a>
+</p>
 
-<!-- [李淳风·2026-11-26] Recruiter-facing refresh: capability-map SVG, qualitative status only, no raw metrics or sensitive details; banner image unchanged. -->
+I design reproducible data platforms, data-quality benchmarks, and applied ML systems for complex operational domains — from imperfect real-world ingestion to governed, auditable delivery.
 
-I build data platforms and domain AI services for operational teams in aviation and logistics. My portfolio, [SoloLakehouse](https://github.com/Jiahong-Que-9527/SoloLakehouse#readme), runs six independent tracks through the full data product lifecycle — reliable ingestion, governed models, cloud delivery, and the DevOps practice that operates and recovers all of it. Every track is versioned, tested and backed by recorded evidence.
+---
 
-## Capability map
+## Featured Work
 
-<img src="assets/capability-map.svg" alt="Capability coverage matrix: six delivered tracks — aviation and air-cargo data, data engineering, ML and MLOps, DevOps and delivery, Google Cloud, and Databricks — across four lifecycle stages: ingest, model, deliver and operate." width="100%">
+### [AirQue — Open Aviation Data Quality Benchmark (`v0.1.0`)](https://github.com/airque-org/airque-benchmark)
 
-## What each track delivers
+An independent open aviation data project measuring how far open ADS-B feeds (`adsb.lol`, ODbL 1.0) can be relied on across **20 European airports × 30 UTC days** (600 airport-day rows) for three analytical uses — with explicit limits, reproducible Python/DuckDB quickstarts, and SHA-256 verified CSV/Parquet releases.
 
-| Track | What I can own | Status |
+<p align="center">
+  <a href="https://airque.org">
+    <img src="assets/airque-snapshot.svg" alt="AirQue Benchmark v0.1.0 summary: 568 airborne vs 380 ground usable airport-days, 67.1% Amsterdam vs 6.4% Frankfurt ground report share, EDDF 9-day drop below 5%" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Measured quality, stated limits: grades evaluate <code>adsb.lol</code> data, not the airports. · <a href="https://airque.org">airque.org</a> · <a href="https://github.com/airque-org/airque-benchmark/releases/tag/v0.1.0">Release v0.1.0</a></sub>
+</p>
+
+| Project | Focus | Stack / Status |
 |---|---|---|
-| [**Aviation & air-cargo data**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Frankfurt-Airport-adsb-intelligence/README.md) | Reproducible ingestion from imperfect sources, data quality and release gates, warehouse models, domain AI for airport ground operations | Flagship |
-| [**Data engineering**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Data-engineering/README.md) | Governed warehouse delivery with dbt, DuckDB, BigQuery and Airflow — contracts, tests, incremental models, CI | Delivered |
-| [**ML / MLOps**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Mlops-engineering/README.md) | End-to-end ML systems: features, training, registry, serving, drift monitoring, retraining orchestration | Delivered |
-| [**DevOps & delivery**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Devops-engineering/README.md) | Source-to-production delivery with rollback, GitOps, observability and incident recovery drills | Delivered |
-| [**Google Cloud**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/gcp/README.md) | Serverless data products on Cloud Run, BigQuery and Pub/Sub, provisioned with Terraform | Delivered |
-| [**Databricks**](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/databricks/README.md) | Governed lakehouse products with Delta, CDC, Unity Catalog and scheduled jobs | Delivered · Free Edition |
+| [**SoloLakehouse**](https://github.com/Jiahong-Que-9527/SoloLakehouse) *(70★)* | Six end-to-end engineering tracks: aviation ADS-B intelligence, governed warehousing, ML/MLOps, DevOps, GCP, Databricks | Flagship portfolio · CI-verified |
+| [**RecordChat**](https://github.com/Jiahong-Que-9527/Recordchat) | Citation-first AI assistant for IATA ONE Record & NE:ONE air-cargo standards | FastAPI · Qdrant · Next.js |
+| [**Living Frankfurt**](https://github.com/Jiahong-Que-9527/living-frankfurt) | Real-time 3D miniature of Frankfurt built on open city, transit, weather & air-traffic data | TypeScript · [frankfurt.airque.org](https://frankfurt.airque.org) |
+| [**gcp-gitops**](https://github.com/Jiahong-Que-9527/gcp-gitops) | Progressive Google Cloud labs: Terraform, GitOps, reliability & evidence-backed delivery | Terraform · GCP · CI |
 
-## Toolbox
+---
 
-- **Languages & data:** `Python` `SQL` `dbt` `DuckDB` `Parquet` `Airflow` `Dagster`
-- **Cloud & lakehouse:** `BigQuery` `Cloud Run` `Pub/Sub` `Terraform` `Databricks` `Delta Lake` `Unity Catalog`
-- **ML:** `MLflow` `feature engineering` `drift monitoring` `model rollback`
-- **Delivery:** `Docker` `GitHub Actions` `GitOps` `k3d · Helm` `observability` `incident recovery`
+## How I Build
 
-## Selected work
+<p align="center">
+  <img src="assets/platform-lifecycle.svg" alt="Platform lifecycle: 01 Ingest, 02 Validate and Model, 03 Serve and AI, 04 Operate" width="100%">
+</p>
 
-- **[Frankfurt Airport ADS-B Intelligence](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Frankfurt-Airport-adsb-intelligence/README.md)** — a local collector for aircraft observations around Frankfurt Airport that reconciles incomplete source data, resumes cleanly after interruptions, and releases only datasets that pass the quality gate. Extended across a multi-year flight history and reconciled end to end in BigQuery.
-- **[Data engineering track](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Data-engineering/README.md)** — a hybrid EV-charging and roaming workload delivered as a governed warehouse: raw ingestion, Kimball marts, incremental SCD Type 2, dbt contracts and cloud cost checks, all green in CI.
-- **[DevOps track](https://github.com/Jiahong-Que-9527/SoloLakehouse/blob/main/Devops-engineering/README.md)** — one service followed from source change to verified deployment: containers, supply-chain checks in CI, digest-based rollback, GitOps drills and incident recovery, packaged as a reusable template.
+- **Data & Governance:** `Python` `SQL` `dbt` `DuckDB` `Parquet` `Dagster` `Airflow` `OpenMetadata` `Superset`
+- **Cloud & Lakehouse:** `BigQuery` `Cloud Run` `Pub/Sub` `Terraform` `Databricks` `Delta Lake` `Unity Catalog`
+- **ML & Applied AI:** `MLflow` `feature engineering` `drift monitoring` `RAG / citation-first QA`
+- **Delivery & Reliability:** `Docker` `GitHub Actions` `GitOps` `k3d · Helm` `observability` `incident recovery`
 
-## Other work
+---
 
-- **[RecordChat](https://github.com/Jiahong-Que-9527/Recordchat)** — a knowledge interface for IATA ONE Record and NE:ONE built with Next.js, FastAPI and Qdrant, presenting source-linked answers for air-cargo data.
-- **[Legacy lakehouse snapshot](https://github.com/Jiahong-Que-9527/SoloLakehouse/tree/741e6da82cdc2cad207aa6ee707b8fb157b0174a)** — a pinned, self-hosted reference implementation (Dagster, Iceberg, Trino) from an earlier generation of the portfolio.
+## Background & Credentials
 
-## Background
+10+ years across aviation technology, software-enabled systems, and logistics. Research Assistant at Frankfurt University of Applied Sciences in the [Digital Testbed Air Cargo](https://www.digital-testbed-air-cargo.com/) context — working on air-cargo movement classification and explainable ML for airport ground operations; doctoral research at Maastricht University in natural language processing.
 
-Research Assistant at Frankfurt University of Applied Sciences in the [Digital Testbed Air Cargo](https://www.digital-testbed-air-cargo.com/) context — air-cargo movement classification and explainable ML for airport ground operations. More than ten years across aviation technology, software-enabled systems and logistics; doctoral research at Maastricht University in natural language processing.
+**Certifications:** Google Cloud Professional Cloud Architect · Databricks Certified AI Engineer Associate
 
-**Credentials:** Google Cloud Professional Cloud Architect · Databricks Certified AI Engineer Associate
+---
 
-I am open to hands-on data, AI and ML platform roles in Germany and the EU. If you work on data reliability, aviation, logistics or practical AI systems, [let's connect](https://www.linkedin.com/in/jiahong-que-215428258/).
+I am open to hands-on **Data / AI Platform Engineer**, **Applied ML Engineer**, and **Cloud & Integration Engineer** roles in Germany and the EU. If you work on data reliability, aviation, logistics, or practical AI systems, reach me via [jiahong.que@airque.org](mailto:jiahong.que@airque.org) or [LinkedIn](https://www.linkedin.com/in/jiahong-que-215428258/).
