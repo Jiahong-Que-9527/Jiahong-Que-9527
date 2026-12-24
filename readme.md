@@ -65,5 +65,5 @@ How far can open ADS-B data be relied on? AirQue grades `adsb.lol` data for **20
 
 - **Experience:** 10+ years across aviation technology, software-enabled systems and logistics
 - **Current research:** Research Assistant at Frankfurt University of Applied Sciences, [Digital Testbed Air Cargo](https://www.digital-testbed-air-cargo.com/), working on air-cargo movement classification and explainable ML for airport ground operations
-- **Doctoral research:** natural language processing, Maastricht University
-- **Certifications:** Google Cloud Professional Cloud Architect · Databricks Certified AI Engineer Associate
+- **Doctoral research:** data-driven airport operations and explainable taxi-in time prediction, Frankfurt University of Applied Sciences, since December 2023
+- **Certifications:** Google Cloud Professional Cloud Architect · Databricks Certified Generative AI Engineer Associate
