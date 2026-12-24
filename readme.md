@@ -3,7 +3,7 @@
     <source media="(max-width: 800px) and (prefers-color-scheme: dark)" srcset="assets/profile-hero-mobile-dark.svg">
     <source media="(max-width: 800px)" srcset="assets/profile-hero-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-hero-dark.svg">
-    <img src="assets/profile-hero.svg" alt="Jiahong Que, Data &amp; AI Platform Engineer, Frankfurt am Main" width="100%">
+    <img src="assets/profile-hero-light.svg" alt="Jiahong Que, Data &amp; AI Platform Engineer, Frankfurt am Main" width="100%">
   </picture>
 </p>
 
@@ -29,7 +29,7 @@ How far can open ADS-B data be relied on? AirQue grades `adsb.lol` data for **20
     <source media="(max-width: 800px) and (prefers-color-scheme: dark)" srcset="assets/airque-snapshot-mobile-dark.svg">
     <source media="(max-width: 800px)" srcset="assets/airque-snapshot-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/airque-snapshot-dark.svg">
-    <img src="assets/airque-snapshot.svg" alt="AirQue Benchmark v0.1.0: 568 of 600 airport-days usable for airborne analysis and 380 for ground surface analysis; ground report share 67.1% in Amsterdam and 6.4% in Frankfurt; Frankfurt ground share below 5% for 9 days" width="100%">
+    <img src="assets/airque-snapshot-light.svg" alt="AirQue Benchmark v0.1.0: 568 of 600 airport-days usable for airborne analysis and 380 for ground surface analysis; ground report share 67.1% in Amsterdam and 6.4% in Frankfurt; Frankfurt ground share below 5% for 9 days" width="100%">
   </picture>
   </a>
 </p>
@@ -52,7 +52,7 @@ How far can open ADS-B data be relied on? AirQue grades `adsb.lol` data for **20
     <source media="(max-width: 800px) and (prefers-color-scheme: dark)" srcset="assets/platform-lifecycle-mobile-dark.svg">
     <source media="(max-width: 800px)" srcset="assets/platform-lifecycle-mobile.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/platform-lifecycle-dark.svg">
-    <img src="assets/platform-lifecycle.svg" alt="Platform lifecycle: ingest, validate and model, serve, operate" width="100%">
+    <img src="assets/platform-lifecycle-light.svg" alt="Platform lifecycle: ingest, validate and model, serve, operate" width="100%">
   </picture>
 </p>
 
