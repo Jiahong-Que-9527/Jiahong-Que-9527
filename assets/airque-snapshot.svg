@@ -1,0 +1,31 @@
+<svg viewBox="0 0 920 156" width="920" height="156" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AirQue Benchmark v0.1.0 summary metrics">
+  <rect width="920" height="156" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="24" y="30" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" font-weight="700" fill="#0369a1">AIRQUE BENCHMARK v0.1.0  ·  20 EUROPEAN AIRPORTS  ·  2026-11-11 TO 12-10 UTC</text>
+  <rect x="24" y="44" width="286" height="94" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="38" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Usable airport-days (of 600)</text>
+  <text x="38" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11" fill="#475569">Airborne</text>
+  <text x="296" y="84" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">568</text>
+  <rect x="38" y="89" width="258" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="38" y="89" width="244" height="8" rx="4" fill="#0284c7"/>
+  <text x="38" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11" fill="#475569">Ground surface</text>
+  <text x="296" y="114" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">380</text>
+  <rect x="38" y="119" width="258" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="38" y="119" width="163" height="8" rx="4" fill="#0ea5e9"/>
+  <rect x="322" y="44" width="286" height="94" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="336" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Ground report share (30 km)</text>
+  <text x="336" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11" fill="#475569">Amsterdam (EHAM)</text>
+  <text x="594" y="84" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">67.1%</text>
+  <rect x="336" y="89" width="258" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="336" y="89" width="173" height="8" rx="4" fill="#0284c7"/>
+  <text x="336" y="114" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11" fill="#475569">Frankfurt (EDDF)</text>
+  <text x="594" y="114" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">6.4%</text>
+  <rect x="336" y="119" width="258" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="336" y="119" width="17" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="620" y="44" width="276" height="94" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="634" y="64" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="12" font-weight="700" fill="#0f172a">Same airport, sudden drop</text>
+  <text x="634" y="97" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="28" font-weight="700" fill="#0284c7">9 days</text>
+  <text x="734" y="91" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11" fill="#475569">EDDF ground share</text>
+  <text x="734" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif" font-size="11" fill="#475569">below 5% threshold</text>
+  <line x1="634" y1="119" x2="880" y2="119" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>
+  <text x="634" y="131" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="10" fill="#64748b">2026-11-13 to 11-21 · adsb.lol (ODbL 1.0)</text>
+</svg>
